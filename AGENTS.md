@@ -17,3 +17,7 @@
 
 - **The Home Repo Pattern**（The Home Repo Pattern 一文的英文原文存档：单个仓库集中存放 skills、AGENTS.md 与共享文档，并用导航指针指向其他仓库，含可复制的 setup prompt）: `docs/the-home-repo-pattern.md`。来源 <https://www.aihero.dev/the-home-repo-pattern>。
 
+## Skill overrides
+
+- When a workflow would write `GLOSSARY.md` or `GLOSSARY-MAP.md` at the repo root, use `docs/` instead.
+- When interviewing the user about a plan or decision, ask one question at a time.
