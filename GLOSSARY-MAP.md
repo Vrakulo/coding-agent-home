@@ -1,0 +1,20 @@
+# GLOSSARY-MAP
+
+跨仓库术语索引。领域词汇表与 ADR 存放在各自工作仓库内；Home Repo 只承载项目无关内容。
+
+## 项目无关术语
+
+- Home Repo 通用术语（工程/Agent 词汇等）：`docs/GLOSSARY.md`
+
+## 各工作仓库
+
+| 仓库 | GLOSSARY | ADR |
+| --- | --- | --- |
+| qianshou | `repos/ZenAI-International-Corp/qianshou/docs/GLOSSARY-MAP.md` | `repos/ZenAI-International-Corp/qianshou/docs/adr/` |
+| miaobi | 待补（见其 AGENTS.md） | 待补 |
+| kaiwu | 待补（见其 AGENTS.md） | 待补 |
+| iac | 待补（见其 AGENTS.md） | 待补 |
+
+- 路径相对于 Home Repo 根目录。
+- 仓库内布局以该仓库自身约定为准（现有仓库为 `docs/` 布局）。
+- 新仓库接入（`add-repo`）或某仓库建出 GLOSSARY / ADR 时更新本表。

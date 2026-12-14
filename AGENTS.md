@@ -19,5 +19,16 @@
 
 ## Skill overrides
 
-- When a workflow would write `GLOSSARY.md` or `GLOSSARY-MAP.md` at the repo root, use `docs/` instead.
+- 领域文档布局用 `docs/`：工作仓库的 GLOSSARY / ADR 写作 `docs/GLOSSARY.md`（多上下文 `docs/GLOSSARY-MAP.md`）与 `docs/adr/`，不放仓库根目录。例外：Home Repo 根目录的 `GLOSSARY-MAP.md` 是跨仓库导航指针，保留原位。
+- Home Repo 只承载项目无关内容：项目无关文档（如 `CODE_STANDARD`）与通用术语（`docs/GLOSSARY.md`）可读写并纳入版本管理。项目相关的 GLOSSARY / ADR 绝不写入 Home Repo，在哪个仓库工作就写进哪个仓库；项目相关文档允许临时在 Home Repo 读写（草稿放 `.scratch/`），但最终必须落到对应工作仓库并清理 Home Repo 副本。
 - When interviewing the user about a plan or decision, ask one question at a time.
+
+## Agent skills
+
+### Issue tracker
+
+issue 在 Multica（workspace `gg-bond`）跟踪，默认 workspace 层级、不挂 project，用 `multica` CLI 操作；标签仅限团队六标签词汇表。See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+跨仓库布局：项目 GLOSSARY 与 ADR 存放在各工作仓库（`docs/` 布局）；Home Repo 仅承载项目无关文档与通用术语（`docs/GLOSSARY.md`）及根目录 `GLOSSARY-MAP.md` 索引。See `docs/agents/domain.md`.
