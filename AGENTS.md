@@ -14,6 +14,8 @@
 
 为仓库 checkout worktree 时，以该仓库下的 `.agents/worktrees/` 作为基础目录（即 `<repo>/.agents/worktrees/<worktree-name>`）。
 
+`.agents/worktrees/` 目录下需有内容为 `*` 的 `.gitignore` 文件，使目录内的 worktree 保持未跟踪。checkout worktree 前确认其存在，缺失则补上。
+
 ## Docs
 
 - **The Home Repo Pattern**（The Home Repo Pattern 一文的英文原文存档：单个仓库集中存放 skills、AGENTS.md 与共享文档，并用导航指针指向其他仓库，含可复制的 setup prompt）: `docs/the-home-repo-pattern.md`。来源 <https://www.aihero.dev/the-home-repo-pattern>。
