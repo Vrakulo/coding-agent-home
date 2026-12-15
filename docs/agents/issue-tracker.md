@@ -1,6 +1,6 @@
 # Issue tracker: Multica
 
-本仓库的 issue 与 spec 存放在 Multica（workspace `gg-bond`），使用 `multica` CLI 操作。
+本仓库的 issue 与 spec 存放在 Multica（workspace `zrd`），使用 `multica` CLI 操作。
 issue 标识符形如 `<WORKSPACE>-<number>`。
 
 issue 默认建在 workspace 层级、不挂 project；当工作本身属于某个已有 project
