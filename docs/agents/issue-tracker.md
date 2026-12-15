@@ -52,5 +52,5 @@ wayfinder 所需的 map / ticket 类型信息不用标签承载，见「Wayfindi
 - **类型读取**：wayfinder skill 原文用 `wayfinder:map` / `wayfinder:<type>` 标签表达；在本仓库按六标签规约一律改用 metadata `wayfinder` 的值（`map` / `research` / `prototype` / `grilling` / `task`），读 metadata 而不是标签。
 - **Blocking**：见约定中的 `--blocked-by`。所有阻塞项关闭后工单才解除阻塞。
 - **Frontier query**：`multica issue children <map>` 中状态为 open、无指派、无未完成阻塞的子 issue（metadata `wayfinder` 为四种 ticket 类型之一），按 map 顺序取第一个。
-- **Claim**：`multica issue assign <n> --to "<自己>" --no-start`，作为会话的第一次写操作。
+- **Claim**：作为会话的第一次写操作，先指派再置为进行中：`multica issue assign <n> --to "<自己>" --no-start`，随后 `multica issue status <n> in_progress --no-start`。两条命令都加 `--no-start`，避免触发额外的 agent run。
 - **Resolve**：`multica issue comment add <n> --content-stdin` 写下结论，`multica issue status <n> done`，再在 map 的 `## Decisions so far` 下补一条上下文指针。
