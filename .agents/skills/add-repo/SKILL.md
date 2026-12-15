@@ -10,8 +10,8 @@ description: 向当前 Home Repo 增量添加并纳管新的子仓库。基于 T
 ## Step 1: 定位并盘点目标仓库
 
 1. 确认用户要添加的目标仓库（本地路径或远程 Git URL）：
-   - 所有纳管仓库的本地路径统一放在本仓库的 `repos/` 目录下，路径格式固定为 `repos/<owner-name>/<repo-name>`（例如 `repos/ZenAI-International-Corp/iac`）。
-   - 若 `repos/<owner-name>/<repo-name>` 已存在，检查其 Git remote（`git -C <path> remote get-url origin`）、默认分支与工作区状态；若用户从外部已有路径迁入或指定了远程 URL 且 `repos/<owner-name>/<repo-name>` 尚不存在，先扫描外部路径或克隆至 `repos/<owner-name>/<repo-name>`。
+   - 所有纳管仓库的基础目录从环境变量 `REPOS_DIR` 解析为绝对路径；若 `REPOS_DIR` 不存在，则回退到本仓库根目录下的 `repos`。路径格式固定为 `$REPOS_DIR/<owner-name>/<repo-name>`（例如 `$REPOS_DIR/ZenAI-International-Corp/iac`）。
+   - 若 `$REPOS_DIR/<owner-name>/<repo-name>` 已存在，检查其 Git remote（`git -C <path> remote get-url origin`）、默认分支与工作区状态；若用户从外部已有路径迁入或指定了远程 URL 且 `$REPOS_DIR/<owner-name>/<repo-name>` 尚不存在，先扫描外部路径或克隆至 `$REPOS_DIR/<owner-name>/<repo-name>`。
 2. 检查目标仓库的职责简介（通过 `README.md`、`AGENTS.md` 或 `gh repo view`），提炼一句简明描述，以及 Agent 访问该仓库前必须注意的提示（例如"修改前先读其 `AGENTS.md`"、"PR 目标分支为 `dev`"等）。
 
 ## Step 2: 盘点并分类共享物料
@@ -36,7 +36,7 @@ description: 向当前 Home Repo 增量添加并纳管新的子仓库。基于 T
    - `installed`：保持已安装状态不变
 2. **`AGENTS.md` 导航指针预览**：展示将在 Home Repo 的 `AGENTS.md` `## Other Repos` 章节中新增的指针行，格式为：
    ```markdown
-   - **<name>** (<仓库简介>): `repos/<owner-name>/<repo-name>`. Clone from `<remote>` if missing. <可选提示，如：修改前先阅读其 `AGENTS.md`>
+   - **<name>** (<仓库简介>): `$REPOS_DIR/<owner-name>/<repo-name>`. Clone from `<remote>` if missing. <可选提示，如：修改前先阅读其 `AGENTS.md`>
    ```
    - 若 Home Repo 纳管的仓库超过约 20 个，建议按业务领域拆分为 `repos/<area>.md` 并在 `AGENTS.md` 中做渐进式披露（Progressive Disclosure）指向这些文件。
 
