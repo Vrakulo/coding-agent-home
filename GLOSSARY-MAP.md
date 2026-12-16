@@ -14,6 +14,7 @@
 | miaobi | 待补（见其 AGENTS.md） | 待补 |
 | kaiwu | 待补（见其 AGENTS.md） | 待补 |
 | iac | 待补（见其 AGENTS.md） | 待补 |
+| zhuangyuan | 待补（见其 AGENTS.md） | 待补 |
 
 - 路径基于工作仓库基础目录 `$REPOS_DIR`（从环境变量 `REPOS_DIR` 解析为绝对路径；未设置时回退到 Home Repo 根目录下的 `repos`）。
 - 仓库内布局以该仓库自身约定为准（现有仓库为 `docs/` 布局）。

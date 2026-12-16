@@ -11,6 +11,7 @@
 - **miaobi** (妙笔内容引擎 Monorepo：Go `apps/server`、Next.js `apps/web`、Node/TypeScript `apps/agent`，工作流注册表 `workflows/`): `$REPOS_DIR/ZenAI-International-Corp/miaobi`. Clone from `git@github.com:ZenAI-International-Corp/miaobi.git` if missing. 修改前先阅读其 `AGENTS.md`（合并前 rebase 到 `main`；含数据库迁移的 PR 必须 rebase 后跑 `make migrate-check`；Multica workspace `zrd`，project `妙手` / `8e268b36-a44e-4094-9ed5-dc1ef13707fe`）。
 - **kaiwu** (开悟：FastAPI Python 后端 `app/` + React 用户端 `frontend-web/`、运营端 `frontend-admin/`、Flutter 移动端 `frontend-mobile/`): `$REPOS_DIR/ZenAI-International-Corp/kaiwu`. Clone from `git@github.com:ZenAI-International-Corp/kaiwu.git` if missing. 修改前先阅读其 `AGENTS.md`（Multica 工作区 `zrd`，project 开悟 / `d45d6301`，issue 前缀 `ZRD`）。
 - **protobufs** (跨服务共享的 Protobuf 契约仓库：buf 管理的 .proto 合约集，覆盖 auth_service / carbuki_service / cs / elevenlabs / yogg 等服务): `$REPOS_DIR/ZenAI-International-Corp/protobufs`. Clone from `git@github.com:ZenAI-International-Corp/protobufs.git` if missing. PR 需通过 Buf CI（buf lint + buf breaking against main）；本地 pre-commit 自动执行 buf format/lint/breaking（要求 buf ≥ 1.54.0）。
+- **zhuangyuan** (状元：统一 Web 运营控制台，Next.js App Router + connect-es / connect-query + TanStack Query v5 + next-intl): `$REPOS_DIR/ZenAI-International-Corp/zhuangyuan`. Clone from `git@github.com:ZenAI-International-Corp/zhuangyuan.git` if missing. 修改前先阅读其 `AGENTS.md`（Multica workspace `zrd`）。
 
 ## Git Worktree
 
