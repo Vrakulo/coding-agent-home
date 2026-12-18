@@ -17,6 +17,7 @@ issue 默认建在 workspace 层级、不挂 project；当工作本身属于某�
 - **子 issue**：`multica issue create --parent <parent> ...`；查看 `multica issue children <parent>`。
 - **阻塞关系**：`multica issue create --blocked-by <blocker> ...`（可重复，UUID 或标识符均可）。
 - **指派**：`multica issue assign <id> --to "<成员/agent/squad>"`。
+- **领取**：领取任务后先指派再置为进行中：`multica issue assign <id> --to "<自己>" --no-start`，随后 `multica issue status <id> in_progress --no-start`；两条命令都加 `--no-start`，避免触发额外的 agent run。
 - **改状态**：`multica issue status <id> <key>`，key 为 `backlog` / `todo` / `in_progress` / `in_review` / `done` / `blocked` / `cancelled`（工作区可有自定义状态）。
 - **关闭为重复**：`multica issue status <id> cancelled --duplicate-of <original>`。
 
