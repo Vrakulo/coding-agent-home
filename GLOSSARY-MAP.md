@@ -11,8 +11,8 @@
 | 仓库 | GLOSSARY | ADR |
 | --- | --- | --- |
 | qianshou | `$REPOS_DIR/ZenAI-International-Corp/qianshou/docs/GLOSSARY-MAP.md` | `$REPOS_DIR/ZenAI-International-Corp/qianshou/docs/adr/` |
-| miaobi | 待补（见其 AGENTS.md） | 待补 |
-| kaiwu | 待补（见其 AGENTS.md） | 待补 |
+| kaiwu | `$REPOS_DIR/ZenAI-International-Corp/kaiwu/docs/GLOSSARY.md` | `$REPOS_DIR/ZenAI-International-Corp/kaiwu/docs/adr/` |
+| miaobi | `$REPOS_DIR/ZenAI-International-Corp/miaobi/docs/GLOSSARY.md` | `$REPOS_DIR/ZenAI-International-Corp/miaobi/docs/adr/` |
 | iac | 待补（见其 AGENTS.md） | 待补 |
 | zhuangyuan | `$REPOS_DIR/ZenAI-International-Corp/zhuangyuan/docs/GLOSSARY.md` | `$REPOS_DIR/ZenAI-International-Corp/zhuangyuan/docs/adr/` |
 
